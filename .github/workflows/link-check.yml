@@ -1,8 +1,10 @@
 name: link check
 
-# Boards in this genre go dark fast. This runs weekly and opens an issue
+# Boards in this genre go dark fast. This runs weekly and reports to an issue
 # rather than failing pull requests, because a contributor should never be
-# blocked by someone else's expired domain.
+# blocked by someone else's expired domain. It keeps one open report: the
+# newest open `dead-link` issue is updated in place, and a new one is opened
+# only when none is open.
 on:
   schedule:
     - cron: '0 6 * * 1'
@@ -33,10 +35,21 @@ jobs:
           output: ./lychee/out.md
           fail: false
 
-      - name: Open an issue for dead links
+      - name: Find the open report
+        id: existing
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh api "repos/${{ github.repository }}/issues?state=open&labels=dead-link&sort=created&direction=desc&per_page=1" \
+            --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the dead-link issue
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
+          issue-number: ${{ steps.existing.outputs.number }}
           title: Dead links in the board list
           content-filepath: ./lychee/out.md
           labels: dead-link, help wanted
