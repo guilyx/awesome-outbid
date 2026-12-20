@@ -146,15 +146,6 @@ boards:
     sourced: true
 
   # -- decay ------------------------------------------------------------------
-  - name: lastspot.lol
-    url: https://lastspot.lol
-    group: decay
-    ranks: products
-    what: >-
-      A 100-slot board where payments set a live value, repeat payments top it
-      up, and every value drops 5% a day. Also maintains an "Outbid & friends"
-      list.
-    sourced: true
   - name: rankwars.lol
     url: https://rankwars.lol
     group: decay
@@ -215,14 +206,6 @@ boards:
     sourced: true
 
   # -- niche ------------------------------------------------------------------
-  - name: xbid.lol
-    url: https://xbid.lol
-    group: niche
-    ranks: X accounts
-    what: >-
-      A public leaderboard of X accounts ranked by one thing — how much you
-      have paid to be on it.
-    sourced: true
   - name: topnewsletters.lol
     url: https://www.topnewsletters.lol
     group: niche

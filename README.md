@@ -24,7 +24,7 @@ curve is flat.
 
 <!-- Generated from data/boards.yml by scripts/build.py. Do not edit by hand. -->
 
-Snapshot: **2026-08-23** · **35** boards described · **25** named only.
+Snapshot: **2026-08-23** · **33** boards described · **25** named only.
 
 Compiled from press coverage, the clone directories, and search results indexing X posts from the launch week. x.com itself could not be read directly, so quoted numbers are those the sources report, not figures we measured.
 
@@ -56,7 +56,6 @@ A bid is a balance that drains, so #1 comes back into reach. Converts one-time p
 
 | Board | Ranks | What it does |
 | --- | --- | --- |
-| [lastspot.lol](https://lastspot.lol) | products | A 100-slot board where payments set a live value, repeat payments top it up, and every value drops 5% a day. Also maintains an "Outbid & friends" list. |
 | [rankwars.lol](https://rankwars.lol) | sites and X handles | Highest bid wins #1, from $5. The first 24 hours are shielded, then your value decays until someone outbids you — so the war never stops. Outbid or top up to climb. |
 | [topple.lol](https://topple.lol) | products | A bid is a balance that drains with time *and* with every click it earns, so the top spot comes back into reach instead of climbing out of it. Also publishes a live tracker of what #1 on outbid.lol currently costs. |
 
@@ -84,7 +83,6 @@ Same mechanic, different audience. The most durable direction, because a niche b
 
 | Board | Ranks | What it does |
 | --- | --- | --- |
-| [xbid.lol](https://xbid.lol) | X accounts | A public leaderboard of X accounts ranked by one thing — how much you have paid to be on it. |
 | [topnewsletters.lol](https://www.topnewsletters.lol) | newsletters | Bid for the inbox. Your amount decides the rank, and paying under the #1 price still places you wherever that bid can reach. |
 | [topseos.lol](https://topseos.lol) | SEO experts, agencies and apps | A pay-to-rank leaderboard for the SEO industry, aimed at its own buyers. |
 | [vibewar.lol](https://vibewar.lol) | vibecoded apps and SaaS | A battlefield for vibecoded apps and SaaS. Founders pay to rank; you outbid them to take their spot. |
