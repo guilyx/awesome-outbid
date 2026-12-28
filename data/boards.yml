@@ -204,6 +204,17 @@ boards:
       a holder paid stays as credit toward the next bid.
     by: Ege Evirgen
     sourced: true
+  - name: whoownsnumber.com
+    url: https://whoownsnumber.com
+    group: map
+    ranks: companies and products, by number
+    what: >-
+      Every number from 1 to 1,000,000 is an ad spot where a company or product
+      can put its logo, a short note and a link. Apart from #1, a spot opens at
+      $10,000 divided by the number, so #100 is $100 and anything from #10,000
+      up is $1. One payment, no monthly fee. To take a number you pay $1 more
+      than its owner has paid in total, and your earlier payments still count.
+    sourced: true
 
   # -- niche ------------------------------------------------------------------
   - name: topnewsletters.lol
